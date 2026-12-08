@@ -22,9 +22,11 @@ Os testes usam nível de significância de **5%**. As saídas apresentam as hip�
 
 | Caminho | Conteúdo |
 | --- | --- |
+| `resultados/` | Pasta criada na execução com as saídas numéricas e os três gráficos. |
 | [`analise_estudo_caso.R`](analise_estudo_caso.R) | Script comentado que carrega os dados, executa as cinco etapas e gera as saídas. |
 | [`dados_estudo_caso.R`](dados_estudo_caso.R) | Base de dados fornecida para a atividade, organizada em vetores e tabelas do R. |
-| `resultados/` | Pasta criada na execução com as saídas numéricas e os três gráficos. |
+| [`Relatorio_estatistica.pdf`](Relatorio_estatistica.pdf) | Relatório final com as tabelas, os gráficos e a interpretação dos resultados. |
+
 
 ## ▶️ Como executar
 
